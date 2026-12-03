@@ -33,6 +33,9 @@ yt-dlp -o ~/PhuongQuyen/storage/app/videos/20261123.mp4 https://www.facebook.com
 yt-dlp -o ~/PhuongQuyen/storage/app/videos/20261124.mp4 https://www.facebook.com/reel/2283024575762428
 yt-dlp -o ~/PhuongQuyen/storage/app/videos/20261125.mp4 https://www.facebook.com/reel/1384589876930309
 yt-dlp -o ~/PhuongQuyen/storage/app/videos/20261126.mp4 https://www.facebook.com/reel/1631178895364558
+yt-dlp -o ~/PhuongQuyen/storage/app/videos/20261201.mp4 https://www.facebook.com/reel/1817383322803303
+yt-dlp -o ~/PhuongQuyen/storage/app/videos/20261202.mp4 https://www.facebook.com/reel/1705609500934784
+yt-dlp -o ~/PhuongQuyen/storage/app/videos/20261203.mp4 https://www.facebook.com/reel/2284711145757468
 
 
 # command lazy push và mở github
